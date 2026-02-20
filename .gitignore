@@ -30,3 +30,7 @@ src-tauri/bin
 src-tauri/icons/*.ico
 src-tauri/icons/*.icns
 src-tauri/icons/*.png
+
+# Flatpak build artifacts
+.flatpak-builder/
+build-dir/
