@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.linoise.Linoise</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Linoise</name>
+  <summary>Decentralized Music Manager</summary>
+  <description>
+    <p>A decentralized music player for Linux with P2P sync and encryption.</p>
+  </description>
+  <launchable type="desktop-id">com.linoise.Linoise.desktop</launchable>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="0.1.0" date="2026-02-19">
+      <description>
+        <p>Initial release.</p>
+      </description>
+    </release>
+  </releases>
+</component>

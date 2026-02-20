@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Linoise
+Comment=Premium Decentralized Music Manager
+Exec=linoise %U
+Icon=com.linoise.Linoise
+Terminal=false
+Type=Application
+Categories=AudioVideo;Audio;Player;
+MimeType=audio/mpeg;audio/ogg;audio/flac;audio/mp4;
+Keywords=Music;P2P;Decentralized;Iroh;
+StartupWMClass=Linoise

@@ -1,0 +1,5 @@
+[Runtime]
+name=com.linoise.Linoise.Debug
+
+[ExtensionOf]
+ref=app/com.linoise.Linoise/x86_64/master
